@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Impact, sans-serif;
+      background: transparent;
+    }
+
+    /* GLASS NAV BOX */
+    .navMenu {
+      padding: 6px 12px;
+      text-align: center;
+      width: fit-content;
+      margin: 8px auto;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      backdrop-filter: blur(7px);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    .navMenu a {
+      color: #272727;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 6px;
+      margin: 0 3px;
+      font-size: 12px;
+      letter-spacing: 0.5px;
+      position: relative;
+    }
+
+    .navMenu a i {
+      font-size: 0.9em;
+      margin-top: 1px;
+    }
+
+    .navMenu a::after {
+      content: "";
+      position: absolute;
+      bottom: -2px;
+      left: 0;
+      width: 0%;
+      height: 1px;
+      background: #d40000;
+      transition: width 0.25s ease;
+    }
+
+    .navMenu a:hover::after {
+      width: 100%;
+    }
+
+    .navMenu a:hover {
+      color: #d40000;
+    }
+
+    /* SOCIAL ICONS */
+    .social-wrapper {
+      margin-top: 4px;
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .icon {
+      font-size: 1em;
+      color: #d40000;
+      transition: transform 0.3s ease;
+    }
+
+    .social:hover .icon {
+      transform: translateY(-2px);
+      color: #7a7a7a;
+    }
+
+    /* EMAIL TEXT UNDER SOCIAL ICONS (NOW MONOSPACE) */
+    .email {
+      display: block;
+      text-align: center;
+      margin-top: 4px;
+      font-size: 11px;
+      color: #d40000;
+      text-decoration: none;
+      transition: color 0.3s ease;
+      font-family: "Courier New", monospace; /* MONO FONT */
+    }
+
+    .email:hover {
+      color: #7a7a7a;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- NAV MENU -->
+  <nav class="navMenu">
+    <a id="home" onclick="navigate(this.id)" href="#"><i class="fa-solid fa-house"></i>Home</a>
+    <a id="about" onclick="navigate(this.id)" href="#"><i class="fa-solid fa-user"></i>About</a>
+    <a id="compositions" onclick="navigate(this.id)" href="#"><i class="fa-solid fa-music"></i>Compositions</a>
+    <a id="blog" onclick="navigate(this.id)" href="#"><i class="fa-solid fa-book"></i>Blog</a>
+    <a id="projects" onclick="navigate(this.id)" href="#"><i class="fa-solid fa-flask"></i>Projects</a>
+    <a id="contact" onclick="navigate(this.id)" href="#"><i class="fa-solid fa-pen-to-square"></i>Contact Form</a>
+  </nav>
+
+  <!-- SOCIAL ICONS -->
+  <div class="social-wrapper">
+    <a href="https://instagram.com/daixcompose" target="_blank" class="social"><i class="fab fa-instagram icon"></i></a>
+    <a href="https://www.tiktok.com/@daixcompose" target="_blank" class="social"><i class="fab fa-tiktok icon"></i></a>
+    <a href="https://www.youtube.com/@daixcompose" target="_blank" class="social"><i class="fab fa-youtube icon"></i></a>
+    <a href="https://facebook.com/daixuanai" target="_blank" class="social"><i class="fab fa-facebook icon"></i></a>
+  </div>
+
+  <!-- CLICKABLE EMAIL BELOW (MONO FONT) -->
+  <a href="mailto:daix@daixcompose.com" class="email">daix@daixcompose.com</a>
+
+  <script>
+    function navigate(id) {
+      if (id === "home") window.open("https://daixcompose.com", "_blank");
+      if (id === "about") window.open("https://www.daixcompose.com/about-me?source=copy_link", "_blank");
+      if (id === "compositions") window.open("https://www.daixcompose.com/compositions?source=copy_link", "_blank");
+      if (id === "blog") window.open("https://www.daixcompose.com/blogs?source=copy_link", "_blank");
+      if (id === "projects") window.open("https://www.daixcompose.com/project?source=copy_link", "_blank");
+      if (id === "contact") window.open("https://www.notion.so/2900a93e481580748fb7ebd0a6248931?source=copy_link", "_blank");
+    }
+  </script>
+
+</body>
+</html>
